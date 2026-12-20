@@ -1,0 +1,4 @@
+count: 5
+min: -2
+max: 10
+mean: 4.00
