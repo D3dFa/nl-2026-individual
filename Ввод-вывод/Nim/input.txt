@@ -1,0 +1,4 @@
+apples 10
+banana 6
+apples -3
+pear 4
