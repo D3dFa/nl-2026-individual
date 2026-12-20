@@ -1,0 +1,3 @@
+food: 450
+transport: 200
+TOTAL: 650

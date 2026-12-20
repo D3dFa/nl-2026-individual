@@ -1,0 +1,4 @@
+food 300
+transport 120
+food 150
+transport 80
