@@ -1,0 +1,5 @@
+INFO started
+WARN low memory
+ERROR timeout
+INFO restarted
+ERROR failed
