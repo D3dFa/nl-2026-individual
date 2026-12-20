@@ -1,0 +1,15 @@
+name: Test 20 programs
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build language toolchains
+        run: docker build -t nl-2026-individual .
+      - name: Compile and run all assignments
+        run: docker run --rm nl-2026-individual
