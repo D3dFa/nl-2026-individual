@@ -1,0 +1,4 @@
+<inventory>
+  <item id="P100"><name>bolt &amp; nut</name><quantity>12</quantity></item>
+  <item id="P200"><name>&lt;panel&gt;</name><quantity>5</quantity></item>
+</inventory>
