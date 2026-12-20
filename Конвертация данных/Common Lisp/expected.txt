@@ -1,0 +1,1 @@
+(("mode" . "debug") ("timeout" . "30") ("url" . "example?a=b"))
