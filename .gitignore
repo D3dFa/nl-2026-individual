@@ -1,0 +1,17 @@
+__pycache__/
+*.jar
+*.class
+*.o
+*.ali
+*.exe
+nimcache/
+**/sum
+**/max_value
+**/inventory
+**/tsv_to_csv
+**/report.txt
+**/output.csv
+**/output.json
+**/output.lisp
+**/output.xml
+Конвертация данных/Standard ML/input.txt
